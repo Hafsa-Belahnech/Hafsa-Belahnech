@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:3B82F6,100:8B5CF6&height=210&section=header&text=Hello,%20I'm%20HAFSA+:)&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=36" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,35:3B82F6,70:8B5CF6,100:A855F7&height=210&section=header&text=Hello,%20I'm%20Hafsa&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=36" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=600&color=22D3EE&center=true&vCenter=true&repeat=true&width=640&lines=Hello+World,+I'm+HAFSA;Welcome+to+my+GitHub+universe;Code+%E2%80%A2+Coffee+%E2%80%A2+Creativity;Always+learning,+always+building" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=600&color=8B5CF6&center=true&vCenter=true&repeat=true&width=640&lines=Hello+World,+I'm+HAFSA;Welcome+to+my+GitHub+universe;Code+%E2%80%A2+Coffee+%E2%80%A2+Creativity;Always+learning,+always+building" alt="Typing SVG" />
+</a>
 
 </div>      
 
@@ -12,12 +14,11 @@
   <tr valign="center">
     <td width="55%" valign="center">
 
-### 🧑‍💻 About Me
+### (👉ﾟヮﾟ)👉 About Me
 
-- 🎓 **Studies:** Computer Science Student
-- 📍 **Country:** Morocco 🇲🇦
--  **Currently building:** web applications & projects
--  **Fun fact:** I debug with `console.log()` and pride ( ◡̀_◡́)ᕤ
+-  **Studies:** Computer Science Student
+-  **Currently building:** web, mobile applications & projects
+-  **Fun fact:** Always with new ideas ( ◡̀_◡́)ᕤ
 -  **Portfolio:** https://mon-portfolio-react-bice.vercel.app/
 
 
@@ -35,8 +36,8 @@
 
 ---
 
-<!-- 🧰 Stack badges b combo Cyan/Blue/Violet -->
-### 🛠️ Tech Stack
+<!-- Stack badges b combo Cyan/Blue/Violet -->
+### ェ Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-22D3EE?style=for-the-badge&logo=java&logoColor=black" />
